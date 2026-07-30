@@ -1,6 +1,6 @@
 services:
   dspbridge-server:
-    image: ghcr.io/mat-ocl/dspbridge-docker:latest
+    image: ghcr.io/mat-ocl/dspbridge-docker:${TAG:-latest}
     ports:
       - "56362:56362/tcp"
       - "56303:56303/udp"
