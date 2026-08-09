@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7.0.0
+        uses: actions/checkout@v7.0.1
 
       # 1. Fetch the latest version from upstream
       - name: Get Latest Upstream Version
@@ -35,7 +35,7 @@ jobs:
 
       # 2. Log in (needed for both checking existence and pushing)
       - name: Log in to the Container registry
-        uses: docker/login-action@v4.4.0
+        uses: docker/login-action@v4.6.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
